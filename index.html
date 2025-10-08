@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Clock & Timezone Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>World Clock</h1>
+    <div class="controls">
+      <button id="addClockBtn">＋ Add Clock</button>
+      <button id="toggleAllBtn">Toggle Analog/Digital</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="clockContainer"></section>
+
+    <section id="converterSection">
+      <h2>Time Converter</h2>
+      <div class="converter">
+        <label>From:
+          <select id="fromZone"></select>
+          <input type="datetime-local" id="fromTime" />
+        </label>
+        <label>To:
+          <select id="toZone"></select>
+        </label>
+        <button id="convertBtn">Convert</button>
+        <div id="result"></div>
+      </div>
+
+      <div class="sliderWrap">
+        <input type="range" id="timeSlider" min="0" max="1439" value="720" />
+        <div id="sliderLabels"></div>
+      </div>
+    </section>
+
+    <section id="logSection">
+      <h2>Activity Log</h2>
+      <ul id="logList"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
